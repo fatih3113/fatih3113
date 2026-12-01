@@ -17,11 +17,6 @@
 <a href="#-lets-connect"><img src="https://img.shields.io/badge/Contact-8b5cf6?style=for-the-badge" /></a>
 <br/><br/>
 
-<a href="#-about-me">About</a> &nbsp;•&nbsp;
-<a href="#️-tech-stack">Tech Stack</a> &nbsp;•&nbsp;
-<a href="#-featured-projects">Projects</a> &nbsp;•&nbsp;
-<a href="#-contribution-snake">Activity</a> &nbsp;•&nbsp;
-<a href="#-lets-connect">Contact</a>
 
 </div>
 
