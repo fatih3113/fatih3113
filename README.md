@@ -10,11 +10,11 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=fatih3113&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/fatih3113?style=for-the-badge&color=8b5cf6&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Repositories-34-8b5cf6?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-22c55e?style=for-the-badge&logo=rocket&logoColor=white" />
-
+<a href="#-about-me"><img src="https://img.shields.io/badge/About-8b5cf6?style=for-the-badge" /></a>
+<a href="#-tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-8b5cf6?style=for-the-badge" /></a>
+<a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-8b5cf6?style=for-the-badge" /></a>
+<a href="#-contribution-snake"><img src="https://img.shields.io/badge/Activity-8b5cf6?style=for-the-badge" /></a>
+<a href="#-lets-connect"><img src="https://img.shields.io/badge/Contact-8b5cf6?style=for-the-badge" /></a>
 <br/><br/>
 
 <a href="#-about-me">About</a> &nbsp;•&nbsp;
