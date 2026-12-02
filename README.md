@@ -1,23 +1,39 @@
 <div align="center">
 
-<br/>
-
 <img src="https://raw.githubusercontent.com/fatih3113/fatih3113/main/assets/banner.svg" width="100%" alt="Mohammad Fatih Mubarok" />
+
+</div>
+
+<table align="center">
+<tr>
+<td align="center" valign="middle" width="340">
+
 <img src="https://raw.githubusercontent.com/fatih3113/fatih3113/main/assets/puzzle-cyber.svg" width="320" alt="Foto Fatih" />
 
+</td>
+<td align="center" valign="middle" width="560">
+
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Fatih+%F0%9F%91%8B;D4+Informatics+Engineering+Student+%F0%9F%8E%93;Web+%26+Mobile+Developer+%F0%9F%92%BB;Backend+with+NestJS+%E2%9A%99%EF%B8%8F;Exploring+Artificial+Intelligence+%F0%9F%A7%A0;Build.+Break.+Learn.+Repeat.+%F0%9F%94%81" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=520&height=60&lines=Hi%2C+I'm+Fatih+%F0%9F%91%8B;D4+Informatics+Engineering+Student+%F0%9F%8E%93;Web+%26+Mobile+Developer+%F0%9F%92%BB;Backend+with+NestJS+%E2%9A%99%EF%B8%8F;Exploring+Artificial+Intelligence+%F0%9F%A7%A0;Build.+Break.+Learn.+Repeat.+%F0%9F%94%81" alt="Typing SVG" />
 </a>
 
 <br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=fatih3113&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/fatih3113?style=for-the-badge&color=8b5cf6&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Open_to-Collaborate-22c55e?style=for-the-badge&logo=rocket&logoColor=white" />
+
+</td>
+</tr>
+</table>
+
+<div align="center">
 
 <a href="#-about-me"><img src="https://img.shields.io/badge/About-8b5cf6?style=for-the-badge" /></a>
 <a href="#-tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-8b5cf6?style=for-the-badge" /></a>
 <a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-8b5cf6?style=for-the-badge" /></a>
 <a href="#-contribution-snake"><img src="https://img.shields.io/badge/Activity-8b5cf6?style=for-the-badge" /></a>
 <a href="#-lets-connect"><img src="https://img.shields.io/badge/Contact-8b5cf6?style=for-the-badge" /></a>
-<br/><br/>
-
 
 </div>
 
@@ -65,11 +81,9 @@ const fatih = {
 
 </details>
 
-<br/>
-
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
 <div align="center">
 
@@ -92,8 +106,6 @@ const fatih = {
 </details>
 
 </div>
-
-<br/>
 
 ---
 
@@ -121,8 +133,6 @@ const fatih = {
 
 </div>
 
-<br/>
-
 ---
 
 ## 🌐 Live Website
@@ -134,8 +144,6 @@ const fatih = {
 </a>
 
 </div>
-
-<br/>
 
 ---
 
@@ -151,29 +159,17 @@ const fatih = {
 
 </div>
 
-<br/>
-
 ---
 
 ## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="mailto:fatihmubarok850@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/mohammad-fatih-mubarok-a69697348">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/tilezogratis">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="https://www.tiktok.com/@patihhhhx">
-  <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
-</a>
-<a href="https://smkfarmasi-alamin-dukuhturi.com/">
-  <img src="https://img.shields.io/badge/Website-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
+<a href="mailto:fatihmubarok850@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/mohammad-fatih-mubarok-a69697348"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.instagram.com/tilezogratis"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.tiktok.com/@patihhhhx"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+<a href="https://smkfarmasi-alamin-dukuhturi.com/"><img src="https://img.shields.io/badge/Website-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 <br/><br/>
 
