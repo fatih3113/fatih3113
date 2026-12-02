@@ -2,7 +2,7 @@
 
 <br/>
 
-# 👋 Mohammad Fatih Mubarok
+<img src="https://raw.githubusercontent.com/fatih3113/fatih3113/main/assets/banner.svg" width="100%" alt="Mohammad Fatih Mubarok" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Fatih+%F0%9F%91%8B;D4+Informatics+Engineering+Student+%F0%9F%8E%93;Web+%26+Mobile+Developer+%F0%9F%92%BB;Backend+with+NestJS+%E2%9A%99%EF%B8%8F;Exploring+Artificial+Intelligence+%F0%9F%A7%A0;Build.+Break.+Learn.+Repeat.+%F0%9F%94%81" alt="Typing SVG" />
