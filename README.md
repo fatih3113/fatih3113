@@ -8,8 +8,6 @@
 <tr>
 <td align="center" valign="middle" width="340">
 
-<img src="https://raw.githubusercontent.com/fatih3113/fatih3113/main/assets/puzzle-cyber.svg" width="320" alt="Foto Fatih" />
-
 </td>
 <td align="center" valign="middle" width="560">
 
