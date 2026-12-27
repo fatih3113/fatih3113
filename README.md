@@ -21,6 +21,7 @@
 <a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-8b5cf6?style=for-the-badge" alt="Projects" /></a>
 <a href="#-contribution-snake"><img src="https://img.shields.io/badge/Activity-8b5cf6?style=for-the-badge" alt="Activity" /></a>
 <a href="#-lets-connect"><img src="https://img.shields.io/badge/Contact-8b5cf6?style=for-the-badge" alt="Contact" /></a>
+<a href="https://mohammad-fatih-mubarok-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-22c55e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
@@ -40,6 +41,7 @@ const fatih = {
   location: "Tegal, Central Java, Indonesia 🇮🇩",
   focus: ["Web", "Mobile", "Backend", "AI"],
   currentlyLearning: ["Flutter", "NestJS", "AI Integration"],
+  portfolio: "https://mohammad-fatih-mubarok-portfolio.vercel.app",
   motto: "Build. Break. Learn. Repeat.",
   openToCollaborate: true,
 };
@@ -122,6 +124,12 @@ const fatih = {
 
 <div align="center">
 
+<a href="https://mohammad-fatih-mubarok-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/👨‍💻_Portfolio_Pribadi-Visit_Website-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Mohammad Fatih Mubarok" />
+</a>
+
+<br/><br/>
+
 <a href="https://smkfarmasi-alamin-dukuhturi.com/">
   <img src="https://img.shields.io/badge/🏫_SMK_Farmasi_Al--Amin_Dukuhturi-Visit_Website-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SMK Farmasi Al-Amin Dukuhturi" />
 </a>
@@ -152,7 +160,7 @@ const fatih = {
 <a href="https://www.linkedin.com/in/mohammad-fatih-mubarok-a69697348"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/tilezogratis"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://www.tiktok.com/@patihhhhx"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-<a href="https://smkfarmasi-alamin-dukuhturi.com/"><img src="https://img.shields.io/badge/Website-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://mohammad-fatih-mubarok-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 <br/><br/>
 
